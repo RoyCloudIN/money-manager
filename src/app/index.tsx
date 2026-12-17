@@ -1,12 +1,11 @@
 import "@/app/global.css";
-import { Text, View, StyleSheet } from "react-native";
+import OpenApplicationButton from "@/components/OpenApplicationButton";
+import { View } from "react-native";
 
 export default function Index() {
   return (
     <View className="flex-1 items-center justify-center bg-white">
-      <Text className="text-xl font-bold text-blue-500">
-        Welcome to Nativewind!
-      </Text>
+      <OpenApplicationButton />
     </View>
   );
 }
